@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Programming Academy 2026</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <div class="orb orb1"></div>
+    <div class="orb orb2"></div>
+    <div class="orb orb3"></div>
+    <div class="stars"></div>
+    <div class="cursor-light"></div>
+
+    <div class="loader">
+        <div class="spinner-box">
+            <div class="spinner"></div>
+            <p>Загрузка будущего...</p>
+        </div>
+    </div>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <i class="fa-solid fa-robot"></i> AI Academy
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Главная</a></li>
+                <li><a href="#courses">Курсы</a></li>
+                <li><a href="#features">Возможности</a></li>
+                <li><a href="#stats">Статистика</a></li>
+                <li><a href="#gallery">Галерея</a></li>
+                <li><a href="#ai">AI Учитель</a></li>
+                <li><a href="#pricing">Тарифы</a></li>
+            </ul>
+            <button class="theme-btn" id="themeBtn" title="Сменить неоновую тему">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+            </button>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 id="heroTitle">Изучай программирование с помощью ИИ</h1>
+            <p class="hero-subtitle">
+                Самая современная академия программирования. HTML, CSS, JavaScript, Python, React, C++,
+                искусственный интеллект и реальные проекты. Начни учиться бесплатно уже сегодня.
+            </p>
+            <div class="hero-buttons">
+                <button id="startBtn" class="btn-primary">Начать обучение</button>
+                <a href="#courses"><button class="btn-secondary">Смотреть курсы</button></a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="image-tilt-container">
+                <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=900" alt="Programming Future">
+            </div>
+        </div>
+    </section>
+
+    <section id="courses" class="courses">
+        <h2 class="section-title">Популярные Курсы</h2>
+        <div class="course-grid">
+            <div class="course-card">
+                <div class="course-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?w=600" alt="HTML">
+                </div>
+                <h3>HTML 5</h3>
+                <p>Создание современных адаптивных сайтов с нуля.</p>
+                <button>Изучать <i class="fa-solid fa-arrow-up-right-from-square"></i></button>
+            </div>
+            <div class="course-card">
+                <div class="course-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600" alt="CSS">
+                </div>
+                <h3>CSS 3</h3>
+                <p>Красивые интерфейсы, Flexbox, Grid и плавные анимации.</p>
+                <button>Изучать <i class="fa-solid fa-arrow-up-right-from-square"></i></button>
+            </div>
+            <div class="course-card">
+                <div class="course-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600" alt="JS">
+                </div>
+                <h3>JavaScript</h3>
+                <p>Глубокое погружение в интерактивность, логику и асинхронность.</p>
+                <button>Изучать <i class="fa-solid fa-arrow-up-right-from-square"></i></button>
+            </div>
+            <div class="course-card">
+                <div class="course-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1526379095098-d400fd0bf935?w=600" alt="Python">
+                </div>
+                <h3>Python</h3>
+                <p>Разработка ИИ, написание нейросетей, ботов и автоматизация.</p>
+                <button>Изучать <i class="fa-solid fa-arrow-up-right-from-square"></i></button>
+            </div>
+            <div class="course-card">
+                <div class="course-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600" alt="React">
+                </div>
+                <h3>React</h3>
+                <p>Создание мощных SPA приложений на компонентной архитектуре.</p>
+                <button>Изучать <i class="fa-solid fa-arrow-up-right-from-square"></i></button>
+            </div>
+            <div class="course-card">
+                <div class="course-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=600" alt="C++">
+                </div>
+                <h3>C++</h3>
+                <p>Высокопроизводительный код, алгоритмы и разработка движков.</p>
+                <button>Изучать <i class="fa-solid fa-arrow-up-right-from-square"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="features">
+        <h2 class="section-title">Почему выбирают нас</h2>
+        <div class="feature-grid">
+            <div class="feature-box">
+                <div class="icon-pulse"><i class="fa-solid fa-brain"></i></div>
+                <h3>ИИ Помощник</h3>
+                <p>Умный ментор подсказывает и проверяет код в режиме реального времени 24/7.</p>
+            </div>
+            <div class="feature-box">
+                <div class="icon-pulse"><i class="fa-solid fa-code"></i></div>
+                <h3>Максимум практики</h3>
+                <p>Никакой скучной теории. Пишем реальные проекты, которые пойдут в портфолио.</p>
+            </div>
+            <div class="feature-box">
+                <div class="icon-pulse"><i class="fa-solid fa-certificate"></i></div>
+                <h3>NFT Сертификаты</h3>
+                <p>Официальное подтверждение навыков, защищенное блокчейном.</p>
+            </div>
+            <div class="feature-box">
+                <div class="icon-pulse"><i class="fa-solid fa-chart-line"></i></div>
+                <h3>Геймификация</h3>
+                <p>Зарабатывай опыт, открывай достижения и прокачивай свой уровень кодинга.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="stats" class="stats">
+        <div class="stats-grid">
+            <div class="stat-box">
+                <h3 data-target="500000">0</h3>
+                <p>Студентов по миру</p>
+            </div>
+            <div class="stat-box">
+                <h3 data-target="120">0</h3>
+                <p>Уникальных курсов</p>
+            </div>
+            <div class="stat-box">
+                <h3 data-target="98">0</h3>
+                <p>Процент трудоустройства</p>
+            </div>
+            <div class="stat-box">
+                <h3 data-target="24">0</h3>
+                <p>Часа поддержки в сутки</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="gallery">
+        <h2 class="section-title">Галерея Академии</h2>
+        <p class="section-subtitle">Взгляните на атмосферу нашего обучения, кампусы и технологии</p>
+        <div class="gallery-grid">
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600" alt="Tech Gallery 1"><div class="overlay"><span>Киберпространство</span></div></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600" alt="Tech Gallery 2"><div class="overlay"><span>Рабочее место</span></div></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600" alt="Tech Gallery 3"><div class="overlay"><span>Разработка ПО</span></div></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=600" alt="Tech Gallery 4"><div class="overlay"><span>Алгоритмы ИИ</span></div></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1526379095098-d400fd0bf935?w=600" alt="Tech Gallery 5"><div class="overlay"><span>Data Science</span></div></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=600" alt="Tech Gallery 6"><div class="overlay"><span>Хакерспейс</span></div></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=600" alt="Tech Gallery 7"><div class="overlay"><span>Умные девайсы</span></div></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=600" alt="Tech Gallery 8"><div class="overlay"><span>Микросхемы</span></div></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=600" alt="Tech Gallery 9"><div class="overlay"><span>Digital Art</span></div></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1509198397868-475647b2a1e5?w=600" alt="Tech Gallery 10"><div class="overlay"><span>Код синий</span></div></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=600" alt="Tech Gallery 11"><div class="overlay"><span>Кибербезопасность</span></div></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=600" alt="Tech Gallery 12"><div class="overlay"><span>Робототехника</span></div></div>
+        </div>
+    </section>
+
+    <section id="ai" class="ai-section">
+        <h2 class="section-title">Интерактивный AI Учитель</h2>
+        <div class="chat-container">
+            <div id="chatBox" class="chat-box">
+                <div class="bot-message">
+                    Привет! Я твой персональный AI-Инструктор. Спроси меня о программировании (например: "Что такое CSS?" или "Как сделать кнопку?").
+                </div>
+            </div>
+            <div class="chat-input">
+                <input type="text" id="userInput" placeholder="Задайте свой вопрос по коду...">
+                <button id="sendBtn"><i class="fa-solid fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <section class="roadmap">
+        <h2 class="section-title">Твой путь развития в 2026</h2>
+        <div class="roadmap-grid">
+            <div class="road-card"><span>01</span> HTML 5 / Структура</div>
+            <div class="road-card"><span>02</span> CSS 3 / Стилизация</div>
+            <div class="road-card"><span>03</span> JavaScript / Анимация</div>
+            <div class="road-card"><span>04</span> Git & GitHub / Контроль</div>
+            <div class="road-card"><span>05</span> React / Фреймворки</div>
+            <div class="road-card"><span>06</span> Node.js / Серверная часть</div>
+            <div class="road-card"><span>07</span> SQL & NoSQL / Базы данных</div>
+            <div class="road-card"><span>08</span> AI Orchestration / Финал</div>
+        </div>
+    </section>
+
+    <section class="newsletter">
+        <div class="newsletter-card">
+            <h2>Получай секретные инсайты</h2>
+            <p>Подпишись на нашу еженедельную рассылку трендов искусственного интеллекта и кодинга.</p>
+            <form>
+                <input type="email" placeholder="Твой лучший email..." required>
+                <button type="submit">Подписаться</button>
+            </form>
+        </div>
+    </section>
+
+    <section class="pricing" id="pricing">
+        <h2 class="section-title">Тарифные планы</h2>
+        <div class="pricing-grid">
+            <div class="price-card">
+                <h3>Free</h3>
+                <div class="price">0$ <span>/ навсегда</span></div>
+                <ul>
+                    <li><i class="fa-solid fa-check"></i> Базовые уроки по вебу</li>
+                    <li><i class="fa-solid fa-check"></i> Доступ к AI-помощнику</li>
+                    <li><i class="fa-solid fa-check"></i> 5 практических задач</li>
+                </ul>
+                <button class="price-btn">Начать бесплатно</button>
+            </div>
+            <div class="price-card premium">
+                <div class="popular-tag">Популярно</div>
+                <h3>Premium</h3>
+                <div class="price">5$ <span>/ месяц</span></div>
+                <ul>
+                    <li><i class="fa-solid fa-check"></i> Все существующие курсы</li>
+                    <li><i class="fa-solid fa-check"></i> Персональный ревью кода</li>
+                    <li><i class="fa-solid fa-check"></i> NFT-Сертификат</li>
+                </ul>
+                <button class="price-btn">Получить доступ</button>
+            </div>
+            <div class="price-card premium-plus">
+                <h3>Premium+</h3>
+                <div class="price">10$ <span>/ месяц</span></div>
+                <ul>
+                    <li><i class="fa-solid fa-check"></i> Выделенный AI Mentor 24/7</li>
+                    <li><i class="fa-solid fa-check"></i> Карьерный трек и стажировка</li>
+                    <li><i class="fa-solid fa-check"></i> Доступ в закрытое VIP-комьюнити</li>
+                </ul>
+                <button class="price-btn">VIP доступ</button>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>AI Academy</h3>
+                <p>Стираем границы между человеческим разумом и кодом машин. Создаем разработчиков будущего.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Навигация</h3>
+                <ul>
+                    <li><a href="#home">Главная</a></li>
+                    <li><a href="#courses">Курсы</a></li>
+                    <li><a href="#pricing">Тарифы</a></li>
+                    <li><a href="#gallery">Галерея</a></li>
+                </ul>
+            </div>
+            <div class="footer-socials">
+                <h3>Мы в сети</h3>
+                <div class="socials">
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    <a href="#" aria-label="Discord"><i class="fab fa-discord"></i></a>
+                    <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="#" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 AI Programming Academy. Все права защищены технологиями будущего.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
